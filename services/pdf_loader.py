@@ -1,6 +1,8 @@
 from pathlib import Path
 import fitz
 from models.page import Page
+from typing import List
+
 
 def load_pdf(file_path: Path) -> List[Page]:
     """

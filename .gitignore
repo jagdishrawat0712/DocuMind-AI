@@ -4,7 +4,7 @@
 # Python Cache
 __pycache__/
 
-#
+
 # Environment Variables
 .env
 
